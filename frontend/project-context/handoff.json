@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-01",
+  "originalScopes": [
+    "D:\\srv\\github\\ofunk\\ontologie8\\auto-ontology-oracle\\frontend"
+  ],
+  "scope": "D:\\srv\\github\\ofunk\\ontologie8\\auto-ontology-oracle\\frontend",
+  "files": [
+    {
+      "source": "projects/github-ofunk-ontologie8-auto-ontology-oracle-frontend-2a70a39e/documents/03304de126d9-AGENTS.md",
+      "target": "documents/03304de126d9-AGENTS.md",
+      "sha256": "93b33cb7a898815826d1dc064a599b8a70402a731e262d4cd0e0302113dcc76f",
+      "bytes": 1079
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-auto-ontology-oracle-frontend-2a70a39e/documents/29548b88e7cf-CLAUDE.md",
+      "target": "documents/29548b88e7cf-CLAUDE.md",
+      "sha256": "70e8a4477042880d59e5b165497ea20219e22f8b13036a671efe113c92dae016",
+      "bytes": 1422
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-auto-ontology-oracle-frontend-2a70a39e/README.md",
+      "target": "IMPORTED_INDEX.md",
+      "sha256": "517258963e8c96f6bccefddff02209d2848cdba2d3f969e8d28f74498f27ab26",
+      "bytes": 577
+    }
+  ],
+  "linkNormalization": "Relative links rebased for the project-owned location. Unpublished historical sources remain text references. originalSha256 retains the verified imported-byte digest."
+}

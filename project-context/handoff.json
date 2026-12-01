@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-01",
+  "originalScopes": [
+    "D:\\srv\\github\\ofunk\\ontologie8\\auto-ontology-oracle"
+  ],
+  "scope": "D:\\srv\\github\\ofunk\\ontologie8\\auto-ontology-oracle",
+  "files": [
+    {
+      "source": "projects/github-ofunk-ontologie8-auto-ontology-oracle-b09a2761/documents/510384a301ea-AGENTS.md",
+      "target": "documents/510384a301ea-AGENTS.md",
+      "sha256": "0d5dbce60ecc4e20721bcb9a0e412ded78db7355c28112536d413cf0baea29c9",
+      "bytes": 5078,
+      "originalSha256": "d224e6ee2f3f057cc9fc2ea0c0b548f7005577fba313ae02245acfa030764032",
+      "linkRebasing": [
+        {
+          "from": "./CLAUDE.md",
+          "to": "../../CLAUDE.md"
+        },
+        {
+          "from": "./skills/nvidia-ontology-setup/",
+          "to": "../../skills/nvidia-ontology-setup"
+        },
+        {
+          "from": "./skills/nvidia-ontology-management/",
+          "to": "../../skills/nvidia-ontology-management"
+        },
+        {
+          "from": "./skills/nvidia-ontology-query/",
+          "to": "../../skills/nvidia-ontology-query"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-auto-ontology-oracle-b09a2761/documents/d6a28910412c-DEPLOYMENT.md",
+      "target": "documents/d6a28910412c-DEPLOYMENT.md",
+      "sha256": "c05b6c0bde2ec13a4df65ac309102fc999270f8542d7f8b916fded55884da6e9",
+      "bytes": 2139
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-auto-ontology-oracle-b09a2761/documents/ed6bc26fe762-CLAUDE.md",
+      "target": "documents/ed6bc26fe762-CLAUDE.md",
+      "sha256": "a3b64894b0b014d810368d1cb0d1df39409b86164029bea4a2fe23f07719a952",
+      "bytes": 3889,
+      "originalSha256": "5aa62caf5b6e85e902a64e618fca6145620e2238ef5f4d9a1b7febdfaeeab403",
+      "linkRebasing": [
+        {
+          "from": "./AGENTS.md",
+          "to": "../../AGENTS.md"
+        },
+        {
+          "from": "./frontend/CLAUDE.md",
+          "to": "../../frontend/CLAUDE.md"
+        }
+      ]
+    },
+    {
+      "source": "projects/github-ofunk-ontologie8-auto-ontology-oracle-b09a2761/README.md",
+      "target": "IMPORTED_INDEX.md",
+      "sha256": "eccd8ce444545ed21c8c67f13d569c321a7d464c8aea87c8231583c389e9ca5a",
+      "bytes": 672
+    }
+  ],
+  "linkNormalization": "Relative links rebased for the project-owned location. Unpublished historical sources remain text references. originalSha256 retains the verified imported-byte digest."
+}

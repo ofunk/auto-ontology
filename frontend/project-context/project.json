@@ -1,0 +1,29 @@
+{
+  "scope": "D:\\srv\\github\\ofunk\\ontologie8\\auto-ontology-oracle\\frontend",
+  "id": "github-ofunk-ontologie8-auto-ontology-oracle-frontend-2a70a39e",
+  "documents": [
+    {
+      "documentId": "03304de126d9f00dc86dabaa5a534975e2f5a7f586bfb7ca4ff095e3c6d3d489",
+      "revision": "e6a9d361aa954f1d109202ae5e20a367a1240358a1a77142024b437d729e9fd8",
+      "generation": 1,
+      "kind": "agent-instructions",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\auto-ontology-oracle\\frontend\\AGENTS.md",
+      "path": "documents/03304de126d9-AGENTS.md",
+      "originalContentHash": "9c15cbf0e05b261858122e7378dcfde3e07c35f40701942cc2e51d53b8171f15"
+    },
+    {
+      "documentId": "29548b88e7cf73b346c2d08d83c7e839266c11d9fcbd602a38690124fe44de1d",
+      "revision": "c831f384514cf8db683af6038f3ad87037788c3d05638070c16d5d69a1a229e7",
+      "generation": 1,
+      "kind": "agent-instructions",
+      "name": "D:\\srv\\github\\ofunk\\ontologie8\\auto-ontology-oracle\\frontend\\CLAUDE.md",
+      "path": "documents/29548b88e7cf-CLAUDE.md",
+      "originalContentHash": "f4a687fefc0055004358deb8d0cfabe7814ddd494f1aa09754706bd37030769f"
+    }
+  ],
+  "rules": [],
+  "skills": [],
+  "originalScopes": [
+    "D:\\srv\\github\\ofunk\\ontologie8\\auto-ontology-oracle\\frontend"
+  ]
+}
